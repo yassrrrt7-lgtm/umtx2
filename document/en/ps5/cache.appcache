@@ -1,5 +1,5 @@
 CACHE MANIFEST
-# Version 20261128_094756
+# Version 20261128_164828
 
 CACHE:
 index.html
@@ -12,6 +12,7 @@ payloads/shsrv-ps5.elf
 payloads/OnionHEN.elf
 payloads/arabi_scanner_poc.elf
 payloads/ps5-versions.elf
+payloads/OnionHEN9.elf
 payloads/arabi_scanner_poc2.elf
 payloads/kstuffpkg.elf
 payloads/ps5debug_dizz.elf
