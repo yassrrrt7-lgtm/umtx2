@@ -504,6 +504,16 @@ const payload_map = [
         toPort: 9021
     },
     {
+        displayTitle: 'arabi_hub121212',
+        description: 'Auto Added',
+        fileName: 'arabi_hub121212.elf',
+        author: 'Auto',
+        projectSource: '',
+        binarySource: '',
+        version: '1.0',
+        toPort: 9021
+    },
+    {
         displayTitle: 'kstuff-1',
         description: 'Auto Added',
         fileName: 'kstuff-1.15-dr-test3-stable.elf',
