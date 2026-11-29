@@ -1,5 +1,5 @@
 CACHE MANIFEST
-# Version 20261129_054512
+# Version 20261129_075603
 
 CACHE:
 index.html
@@ -10,6 +10,7 @@ payloads/ps5_bridge.elf
 payloads/shadowmountpluspkg.elf
 payloads/ps5_bridgezzz.elf
 payloads/arabi_afr_poc.elf
+payloads/arabi_hub101010.elf
 payloads/arabi_hub1111.elf
 payloads/OnionHEN9.elf
 payloads/shadowmountplus12.elf
