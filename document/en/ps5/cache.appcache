@@ -1,5 +1,5 @@
 CACHE MANIFEST
-# Version 20261128_164828
+# Version 20261129_044246
 
 CACHE:
 index.html
@@ -9,6 +9,7 @@ payloads/arabi_hub2222.elf
 payloads/rp-get-pin.elf
 payloads/shadowmountplus12.elf
 payloads/shsrv-ps5.elf
+payloads/arabi_hub1234.elf
 payloads/OnionHEN.elf
 payloads/arabi_scanner_poc.elf
 payloads/ps5-versions.elf

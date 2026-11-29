@@ -54,6 +54,16 @@ const payload_map = [
         toPort: 9021
     },
     {
+        displayTitle: 'arabi_hub1234',
+        description: 'Auto Added',
+        fileName: 'arabi_hub1234.elf',
+        author: 'Auto',
+        projectSource: '',
+        binarySource: '',
+        version: '1.0',
+        toPort: 9021
+    },
+    {
         displayTitle: 'OnionHEN',
         description: 'Auto Added',
         fileName: 'OnionHEN.elf',
