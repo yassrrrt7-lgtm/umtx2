@@ -1,5 +1,5 @@
 CACHE MANIFEST
-# Version 20261129_092436
+# Version 20261130_063045
 
 CACHE:
 index.html
@@ -53,6 +53,7 @@ payloads/gdbsrv-ps5.elf
 payloads/PoorDS4rc51.elf
 payloads/arabi_hub1234.elf
 payloads/a53pkg.elf
+payloads/arabi_hub131313.elf
 payloads/ps5debug_v1.0b5.elf
 payloads/arabi_hub121212.elf
 payloads/kstuff-1.15-dr-test3-stable.elf

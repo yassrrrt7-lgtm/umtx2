@@ -494,6 +494,16 @@ const payload_map = [
         toPort: 9021
     },
     {
+        displayTitle: 'arabi_hub131313',
+        description: 'Auto Added',
+        fileName: 'arabi_hub131313.elf',
+        author: 'Auto',
+        projectSource: '',
+        binarySource: '',
+        version: '1.0',
+        toPort: 9021
+    },
+    {
         displayTitle: 'ps5debug_v1',
         description: 'Auto Added',
         fileName: 'ps5debug_v1.0b5.elf',
