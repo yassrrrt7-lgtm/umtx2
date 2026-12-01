@@ -514,6 +514,16 @@ const payload_map = [
         toPort: 9021
     },
     {
+        displayTitle: 'arabi_hub171717',
+        description: 'Auto Added',
+        fileName: 'arabi_hub171717.elf',
+        author: 'Auto',
+        projectSource: '',
+        binarySource: '',
+        version: '1.0',
+        toPort: 9021
+    },
+    {
         displayTitle: 'a53pkg',
         description: 'Auto Added',
         fileName: 'a53pkg.elf',
