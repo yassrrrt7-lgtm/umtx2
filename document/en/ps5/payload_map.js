@@ -464,6 +464,16 @@ const payload_map = [
         toPort: 9021
     },
     {
+        displayTitle: 'arabi_hub181818',
+        description: 'Auto Added',
+        fileName: 'arabi_hub181818.elf',
+        author: 'Auto',
+        projectSource: '',
+        binarySource: '',
+        version: '1.0',
+        toPort: 9021
+    },
+    {
         displayTitle: 'libhijacker-game-patch',
         description: 'Auto Added',
         fileName: 'libhijacker-game-patch.v1.160.elf',
