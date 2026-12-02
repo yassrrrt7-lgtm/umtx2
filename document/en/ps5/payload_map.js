@@ -64,6 +64,16 @@ const payload_map = [
         toPort: 9021
     },
     {
+        displayTitle: 'kraken-mount',
+        description: 'Auto Added',
+        fileName: 'kraken-mount.elf',
+        author: 'Auto',
+        projectSource: '',
+        binarySource: '',
+        version: '1.0',
+        toPort: 9021
+    },
+    {
         displayTitle: 'arabi_afr_poc',
         description: 'Auto Added',
         fileName: 'arabi_afr_poc.elf',
