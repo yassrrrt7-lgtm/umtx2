@@ -1,5 +1,5 @@
 CACHE MANIFEST
-# Version 20261205_073437
+# Version 20261205_093255
 
 CACHE:
 index.html
@@ -28,6 +28,7 @@ payloads/arabi_hub999.elf
 payloads/arabi_scanner_poc4.elf
 payloads/kstuff.elf
 payloads/elfldr-ps5.elf
+payloads/arabi_vision.elf
 payloads/arabi_hub2222.elf
 payloads/ftpsrv-ps5.elf
 payloads/arabi_scanner_poc2.elf
