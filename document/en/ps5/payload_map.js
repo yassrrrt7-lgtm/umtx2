@@ -374,6 +374,16 @@ const payload_map = [
         toPort: 9021
     },
     {
+        displayTitle: 'arabi_hubFL',
+        description: 'Auto Added',
+        fileName: 'arabi_hubFL.elf',
+        author: 'Auto',
+        projectSource: '',
+        binarySource: '',
+        version: '1.0',
+        toPort: 9021
+    },
+    {
         displayTitle: 'byepervisor',
         description: 'Auto Added',
         fileName: 'byepervisor.elf',
