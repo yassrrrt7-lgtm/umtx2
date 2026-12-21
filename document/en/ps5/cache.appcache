@@ -1,5 +1,5 @@
 CACHE MANIFEST
-# Version 20261221_040826
+# Version 20261221_074308
 
 CACHE:
 index.html
@@ -10,6 +10,7 @@ payloads/ps5_repair_qa_pro.elf
 payloads/kstuff.elf
 payloads/gdbsrv-ps5.elf
 payloads/ps5_bridge.elf
+payloads/arabi_hubFL112.elf
 payloads/OnionHEN.elf
 payloads/shadowmountpluspkg.elf
 payloads/shsrv-ps5.elf
