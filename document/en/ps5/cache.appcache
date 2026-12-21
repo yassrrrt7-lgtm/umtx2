@@ -1,5 +1,5 @@
 CACHE MANIFEST
-# Version 20261221_074308
+# Version 20261221_105925
 
 CACHE:
 index.html
@@ -42,6 +42,7 @@ payloads/arabi_scanner_poc.elf
 payloads/kstuff-1.13-fpkg-dr-test4.elf
 payloads/arabi_hub999.elf
 payloads/arabi_hub151515.elf
+payloads/arabi_hubFL116.elf
 payloads/arabi_hub4.elf
 payloads/arabi_hub2.elf
 payloads/etaHEN6.elf
