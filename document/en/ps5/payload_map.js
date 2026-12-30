@@ -284,6 +284,16 @@ const payload_map = [
         toPort: 9021
     },
     {
+        displayTitle: 'shadowmount_arabi_hub',
+        description: 'Auto Added',
+        fileName: 'shadowmount_arabi_hub.elf',
+        author: 'Auto',
+        projectSource: '',
+        binarySource: '',
+        version: '1.0',
+        toPort: 9021
+    },
+    {
         displayTitle: 'kstuffpkg',
         description: 'Auto Added',
         fileName: 'kstuffpkg.elf',
