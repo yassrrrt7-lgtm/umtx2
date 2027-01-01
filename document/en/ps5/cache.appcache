@@ -1,5 +1,5 @@
 CACHE MANIFEST
-# Version 20270101_123950
+# Version 20270101_130955
 
 CACHE:
 index.html
@@ -33,6 +33,7 @@ payloads/klogsrv-ps5.elf
 payloads/OnionHEN9.elf
 payloads/arabi_hub171717.elf
 payloads/ps5_turbo_web.elf
+payloads/ps5_turbo_webPhone2.elf
 payloads/ps5_bridge.elf
 payloads/arabi_hub161616.elf
 payloads/kstuff.elf
