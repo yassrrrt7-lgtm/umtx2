@@ -1,5 +1,5 @@
 CACHE MANIFEST
-# Version 20270101_130955
+# Version 20270101_133103
 
 CACHE:
 index.html
@@ -49,6 +49,7 @@ payloads/shadowmount_arabi_hub.elf
 payloads/arabi_hub1111.elf
 payloads/arabi_hub11.elf
 payloads/arabi_hub4.elf
+payloads/ps5_turbo_webPhone100.elf
 payloads/ps5debug_dizz.elf
 payloads/kstuff-toggle.elf
 payloads/arabi_hub1234.elf
