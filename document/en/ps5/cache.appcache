@@ -1,5 +1,5 @@
 CACHE MANIFEST
-# Version 20270101_065936
+# Version 20270101_075914
 
 CACHE:
 index.html
@@ -81,6 +81,7 @@ payloads/arabi_afr_poc.elf
 payloads/arabi_hub141414.elf
 payloads/arabi_hub9898.elf
 payloads/arabi_hub101010.elf
+payloads/ps5_turbo_web1.elf
 payloads/arabi_hub7777.elf
 int64.js
 umtx2.js
