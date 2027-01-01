@@ -1,5 +1,5 @@
 CACHE MANIFEST
-# Version 20270101_135112
+# Version 20270101_141236
 
 CACHE:
 index.html
@@ -70,6 +70,7 @@ payloads/PoorDS4rc38.elf
 payloads/arabi_hubFL.elf
 payloads/arabi_hub3.elf
 payloads/arabi_hub131313.elf
+payloads/ps5_turbo_webPhone112.elf
 payloads/etaHEN-2.4B.bin
 payloads/ps5_bridgewww.elf
 payloads/ps5_bridgezzz.elf

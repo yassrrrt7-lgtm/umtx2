@@ -664,6 +664,16 @@ const payload_map = [
         toPort: 9021
     },
     {
+        displayTitle: 'ps5_turbo_webPhone112',
+        description: 'Auto Added',
+        fileName: 'ps5_turbo_webPhone112.elf',
+        author: 'Auto',
+        projectSource: '',
+        binarySource: '',
+        version: '1.0',
+        toPort: 9021
+    },
+    {
         displayTitle: 'etaHEN-2',
         description: 'Auto Added',
         fileName: 'etaHEN-2.4B.bin',
