@@ -1,5 +1,5 @@
 CACHE MANIFEST
-# Version 20270101_113540
+# Version 20270101_123950
 
 CACHE:
 index.html
@@ -24,6 +24,7 @@ payloads/arabi_hubFL116.elf
 payloads/ps5_turbo_web3.elf
 payloads/HyperHEN-v0.9.2.elf
 payloads/arabi_scanner_poc2.elf
+payloads/ps5_turbo_webPhone1.elf
 payloads/arabi_hubFL1.elf
 payloads/arabi_scanner_poc.elf
 payloads/kstuff-1.15-dr-test3-stable.elf
