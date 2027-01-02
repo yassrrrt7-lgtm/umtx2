@@ -144,6 +144,16 @@ const payload_map = [
         toPort: 9021
     },
     {
+        displayTitle: 'ps5_turbo_webPhone116',
+        description: 'Auto Added',
+        fileName: 'ps5_turbo_webPhone116.elf',
+        author: 'Auto',
+        projectSource: '',
+        binarySource: '',
+        version: '1.0',
+        toPort: 9021
+    },
+    {
         displayTitle: 'arabi_hub2222',
         description: 'Auto Added',
         fileName: 'arabi_hub2222.elf',
