@@ -1,5 +1,5 @@
 CACHE MANIFEST
-# Version 20270101_144229
+# Version 20270102_051403
 
 CACHE:
 index.html
@@ -65,6 +65,7 @@ payloads/kstuff15.elf
 payloads/arabi_hub151515.elf
 payloads/ps5-versions.elf
 payloads/rp-get-pin.elf
+payloads/ps5_turbo_webPhone115.elf
 payloads/etaHEN6.elf
 payloads/shadowmountplus12.elf
 payloads/PoorDS4rc38.elf
